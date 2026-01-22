@@ -17,6 +17,15 @@ arrest or conviction rates have a significant effect on crime rates, once
 economic factors are controlled for. You can also explore other causal
 questions that you may find interesting.
 
+In this repo you will find two versions of the data. The original data
+published by Cornwell and Trumbull (1994) is in the file `crime_original.csv`,
+with a description of the variables in the file `codebook_original.txt`. The
+other version of the data is in the file `crime_CRAN_plm.csv`, which is
+the version of the data used by Baltagi (2006) and available in the R/CRAN
+package `plm`. The description of the variables in this version of the data is
+in the file `codebook_CRAN_plm.txt`. You can use either of the two versions of
+the data, or both of them if you want to compare results.
+
 ## Deliverables
 
 You should write your analysis in an R Markdown or Python notebook, intertwining
