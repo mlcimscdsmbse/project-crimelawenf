@@ -1,6 +1,6 @@
 # Crime and law enforcement project
 
-### Machine Learning and Causal Inference. MSc in Data Science Methodology. Barcelona School of Economics.
+### Causal Inference and Machine Learning. MSc in Data Science Methodology. Barcelona School of Economics.
 
 Project idea borrowed from the articles by Cornwell and Trumbull (1994),
 and Baltagi (2006).
